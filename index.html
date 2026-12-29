@@ -717,7 +717,7 @@ function renderRounds(){
       const nA = tA.map(p=>S.names[p]).join(" & ");
       const nB = tB.map(p=>S.names[p]).join(" & ");
       if(sc){
-        line.innerHTML = nA+" <b>"+sc[0]+"–"+sc[1]+"</b> "+nB;
+        line.append(nA+" ", el("b","",sc[0]+"–"+sc[1]), " "+nB);
       }else{
         line.textContent = nA+" vs "+nB;
       }
